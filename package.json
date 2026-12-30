@@ -1,0 +1,27 @@
+{
+  "name": "verool-automation",
+  "version": "1.0.0",
+  "description": "Verool Web Automation Framework using Playwright and TypeScript",
+  "private": true,
+  "scripts": {
+    "test": "playwright test --headed",
+    "test:headless": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:login": "playwright test tests/web/login.spec.ts --headed",
+    "allure:generate": "allure generate ./allure-results --clean",
+    "allure:open": "allure open"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^24.0.0",
+    "allure": "^3.22.1",
+    "allure-playwright": "^3.17.0",
+    "tsx": "^4.0.0",
+    "typescript": "^7.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.0"
+  }
+}
